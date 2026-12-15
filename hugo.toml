@@ -1,0 +1,12 @@
+baseURL = "/"
+title = "Two Nines Five"
+languageCode = "en-us"
+relativeURLs = true
+enableRobotsTXT = true
+
+[params]
+description = "Dev & Ops, Unraveled"
+author = "Two Nines Five"
+
+[permalinks]
+blog = "/blog/:year/:month/:day/:slug/"

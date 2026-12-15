@@ -1,0 +1,27 @@
+{{ define "main" }}
+<main id="top" class="blog-page">
+  <section class="blog-hero">
+    <p class="eyebrow">Field notes</p>
+    <h1>Ideas worth<br /><em>unraveling.</em></h1>
+  </section>
+
+  <section class="blog-list" aria-label="Blog posts">
+    {{ range .Pages.ByDate.Reverse }}
+      <article class="blog-card">
+        <a href="{{ .RelPermalink }}">
+          <p class="blog-card-date">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">
+              {{ .Date.Format "January 2, 2006" }}
+            </time>
+          </p>
+          <h2>{{ .Title }}</h2>
+          <p>{{ .Summary | plainify | truncate 180 }}</p>
+          <span class="blog-card-link">Read field note <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+    {{ else }}
+      <p>No field notes yet.</p>
+    {{ end }}
+  </section>
+</main>
+{{ end }}

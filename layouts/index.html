@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="{{ "styles.css" | relURL }}" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -28,6 +28,7 @@
         <a href="#explore">Explore</a>
         <a href="#approach">Approach</a>
         <a href="#podcast">Podcast</a>
+        <a href="{{ "/blog/" | relURL }}">Blog</a>
         <a href="#contact">Contact</a>
       </nav>
       <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
@@ -132,7 +133,7 @@
       <section class="podcast" id="podcast" aria-labelledby="podcast-title">
         <div class="podcast-art">
           <img
-            src="./assets/twoninesfive-logo.png"
+            src="{{ "assets/twoninesfive-logo.png" | relURL }}"
             alt="Two Nines Five logo"
             width="1500"
             height="1500"
@@ -177,6 +178,6 @@
       <p>© <span id="year"></span> Two Nines Five</p>
     </footer>
 
-    <script src="./script.js"></script>
+    <script src="{{ "script.js" | relURL }}"></script>
   </body>
 </html>

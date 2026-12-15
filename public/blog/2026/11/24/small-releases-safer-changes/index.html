@@ -1,0 +1,23 @@
+<!doctype html><html lang=en-us><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=description content="Use incremental delivery and fast feedback to limit risk without slowing teams down."><meta name=theme-color content="#f1ff4a"><title>Small Releases, Safer Changes — Two Nines Five</title><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel=stylesheet><link rel=stylesheet href=../../../../../styles.css></head><body><div class=noise aria-hidden=true></div><header class=site-header><a class=brand href=../../../../../ aria-label="Two Nines Five home"><span class=brand-mark aria-hidden=true>295</span>
+<span class=brand-name>TWO NINES FIVE</span></a><nav class=nav aria-label="Main navigation"><a href=../../../../../#explore>Explore</a>
+<a href=../../../../../#approach>Approach</a>
+<a href=../../../../../#podcast>Podcast</a>
+<a href=../../../../../blog/>Blog</a>
+<a href=../../../../../#contact>Contact</a></nav><button class=menu-button type=button aria-label="Toggle menu" aria-expanded=false>
+<span></span><span></span></button></header><main id=top class=post-page><article class=post><header class=post-header><p class=eyebrow>Field note</p><h1>Small Releases, Safer Changes</h1><p class=post-meta><time datetime=2026-11-24>November 24, 2026
+</time><span aria-hidden=true>·</span>
+<span>Two Nines Five</span></p></header><div class=post-content><p>Every release carries some uncertainty. Large batches make that uncertainty harder to
+manage: more code changes at once mean more possible causes when something goes
+wrong.</p><p>Smaller releases reduce the size of each decision. They make it easier to understand
+what changed, notice an unexpected effect, and respond before an issue spreads.</p><h2 id=make-changes-easy-to-reverse>Make changes easy to reverse</h2><p>Separate deployment from exposure when the architecture allows it. A feature flag can
+let a team deploy code safely before enabling it for everyone, while a canary can
+expose a small share of traffic to a change first.</p><p>These techniques are not a substitute for testing or sound design. They create a
+controlled way to observe a change and pause or reverse it when evidence suggests a
+problem.</p><h2 id=define-what-healthy-looks-like>Define what healthy looks like</h2><p>Before a rollout, choose a small set of signals that represent service health:
+request failures, latency, and the key user journey affected by the change. Compare
+those signals during rollout with a known baseline.</p><p>Agree in advance on what would stop the rollout. A clear threshold prevents teams
+from debating the decision while customers are already experiencing an issue.</p><h2 id=learn-from-the-delivery-path>Learn from the delivery path</h2><p>Track how long it takes to move a reviewed change into production, how often releases
+need intervention, and how quickly service recovers from a failed change. Use these
+measures to find friction in the delivery system, not to rank individuals.</p><p>Frequent, reversible changes make delivery less dramatic. The result is not change
+without risk, but risk that is visible, bounded, and easier to learn from.</p></div></article></main><footer><a class="brand brand-footer" href=../../../../../><span class=brand-mark aria-hidden=true>295</span>
+<span class=brand-name>TWO NINES FIVE</span></a><p>Unraveling software, one layer at a time.</p><p>© <span id=year></span> Two Nines Five</p></footer><script src=../../../../../script.js></script></body></html>

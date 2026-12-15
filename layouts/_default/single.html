@@ -1,0 +1,21 @@
+{{ define "main" }}
+<main id="top" class="post-page">
+  <article class="post">
+    <header class="post-header">
+      <p class="eyebrow">Field note</p>
+      <h1>{{ .Title }}</h1>
+      <p class="post-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">
+          {{ .Date.Format "January 2, 2006" }}
+        </time>
+        <span aria-hidden="true">·</span>
+        <span>{{ .Params.author | default .Site.Params.author }}</span>
+      </p>
+    </header>
+
+    <div class="post-content">
+      {{ .Content }}
+    </div>
+  </article>
+</main>
+{{ end }}
