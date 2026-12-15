@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Two Nines Five"
-date: 2026-12-15
+date: 2026-01-15
 description: "Why we're starting this field journal for software development and operations."
 author: "Two Nines Five"
 ---
